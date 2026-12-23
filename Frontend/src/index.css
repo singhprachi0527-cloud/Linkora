@@ -1,0 +1,42 @@
+
+@import "tailwindcss";
+
+/* Design System */
+:root {
+  --color-charcoal: #29232B;
+  --color-mauve: #65505A;
+  --color-dusty-rose: #C17C79;
+  --color-peach: #F0A68A;
+  --color-cream: #FBE2CB;
+
+  --color-background: #29232B;
+  --color-surface: #342D35;
+  --color-text: #FBE2CB;
+  --color-muted: #B7A9B0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: Inter, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
